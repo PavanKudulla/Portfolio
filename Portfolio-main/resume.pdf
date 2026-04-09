@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan Kudulla | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<style>
+    /* General Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.highlight {
+    color: #009688;
+    font-weight: bold;
+}
+
+.section {
+    padding: 60px 20px;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    padding: 15px 20px;
+}
+
+nav h1, nav ul li a {
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+}
+
+.dark-mode-toggle {
+    cursor: pointer;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background-color: #111;
+    color: white;
+}
+
+.dark-mode nav {
+    background: #000;
+}
+
+/* Project Grid */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+/* Dark Mode Styles */
+.dark-mode .project-card {
+    background: #222;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+/* Dark Mode Toggle */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    background-color: gray;
+}
+
+</style>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1>Pavan Kudulla</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="dark-mode-toggle">
+                <label class="switch">
+                    <input type="checkbox" id="dark-mode-toggle">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="container">
+            <h2 class="fade-in">Hi, I'm <span class="highlight">Pavan Kudulla</span> 👋</h2>
+            <p class="fade-in">Full-Stack Developer | Passionate about building scalable applications.</p>
+            <div class="buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="resume.pdf" class="btn" download>📄 Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I specialize in building web applications using **Python, JavaScript, and modern frameworks**. My focus is on writing clean, efficient, and maintainable code.</p>
+            <ul>
+                <li>🔹 Experienced in **HTML, CSS, JavaScript, React.js, Python, Django**</li>
+                <li>🔹 Knowledge of **REST APIs, Databases (SQLite), Git, Bootstrap**</li>
+                <li>🔹 Passionate about problem-solving & continuous learning</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                
+                <div class="project-card fade-in">
+                    <img src="tripwithme.png" alt="TripWithMe">
+                    <h3>🚗 TripWithMe – Ride-Sharing Platform</h3>
+                    <p>A **ride-sharing app** allowing users to search, book, and manage rides.</p>
+                    <span>Tech Stack: Python, Django, JavaScript, Bootstrap</span>
+                </div>
+
+                <div class="project-card fade-in">
+                    <img src="wikipedia.png" alt="Wikipedia Search">
+                    <h3>🔍 Wikipedia Search App</h3>
+                    <p>A search app that fetches Wikipedia results dynamically.</p>
+                    <span>Tech Stack: HTML, CSS, JavaScript, REST API</span>
+                </div>
+
+                <div class="project-card fade-in">
+                    <img src="todo.png" alt="Todo App">
+                    <h3>✅ Todo List App</h3>
+                    <p>A task management app with CRUD operations and local storage.</p>
+                    <span>Tech Stack: HTML, CSS, JavaScript</span>
+                </div>
+
+                <div class="project-card fade-in">
+                    <img src="onepiece.png" alt="OnePiece Website">
+                    <h3>🎭 OnePiece Website</h3>
+                    <p>A fan website showcasing OnePiece characters, videos, and more.</p>
+                    <span>Tech Stack: HTML, CSS, Bootstrap</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>📩 Email: <a href="mailto:pa1kudulla72826@gmail.com">pa1kudulla72826@gmail.com</a></p>
+            <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/pavan-kudulla" target="_blank">linkedin.com/in/pavan-kudulla</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Pavan Kudulla | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
